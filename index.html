@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Mahi 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe Script", cursive, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      background: url('https://i.ibb.co/wdDyrV5/birthday-bg.jpg') no-repeat center center/cover;
+      color: #fff;
+      overflow: hidden;
+    }
+    .container {
+      max-width: 900px;
+      padding: 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    h1, p {
+      font-size: 2em;
+      line-height: 1.5;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+      animation: popIn 2s ease-in-out;
+    }
+    .btn {
+      margin-top: 30px;
+      padding: 12px 25px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 25px;
+      background: linear-gradient(45deg, #ff6ec4, #7873f5);
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+      animation: fadeInUp 2s ease-in-out;
+    }
+    .btn:hover {
+      transform: scale(1.1);
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes popIn {
+      0% {transform: scale(0.7); opacity: 0;}
+      100% {transform: scale(1); opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="messageBox">
+    <h1>🌸✨ Happy Birthday, My Dearest Mahi! ✨🌸</h1>
+    <button class="btn" onclick="nextMessage()">Next ➡️</button>
+  </div>
+
+  <script>
+    const messages = [
+      "🌸✨ Happy Birthday, My Dearest Mahi! ✨🌸",
+      "On this very special day, I want to celebrate not just your birthday, but you—the most precious soul I’ve been blessed to know. 💖 From the moment you entered my life, everything felt brighter, softer, and more meaningful. 🌟",
+      "Mahi, you are not just a friend—you are my closest companion, my safe place, my soul connection, and my forever special person. 💕 Whenever I think of true friendship, love, and trust, your name comes to my heart first.",
+      "You are the kind of person who makes the world more beautiful simply by being in it. 🌍🌹 Your smile has the power to heal, your words bring peace, and your presence feels like home. 🏡💫",
+      "On your birthday today, I pray for nothing but the purest happiness for you. May your days be filled with endless laughter 😄, your nights with peace 🌙✨, and your life with love, success, and countless blessings 🌈🤍.",
+      "Remember this always—you are irreplaceable in my life. No matter where destiny takes us, you’ll always be my closest, special, soulmate friend. 🫶💞",
+      "So here’s to you, Mahi—<br>🌹 A heart as soft as a flower,<br>🔥 A soul as bright as the stars,<br>💎 And a bond that will remain forever unbreakable.",
+      "Happy Birthday once again, my dearest Mahi! 🥳🎂✨ May this year bring you everything your heart desires, and may you always shine just the way you do in my life. 🌟💖🌸",
+      "With endless love, prayers, and respect,<br>— From the one who feels lucky to have you in their life 💕",
+      "Sorry for writing too much. And also sorry for my previous all behaviours.<br><br>✨ Best of luck for your College life ✨"
+    ];
+
+    let index = 0;
+    function nextMessage() {
+      index++;
+      if (index < messages.length) {
+        document.getElementById("messageBox").innerHTML = `
+          <p>${messages[index]}</p>
+          <button class="btn" onclick="nextMessage()">Next ➡️</button>
+        `;
+      } else {
+        document.getElementById("messageBox").innerHTML = `
+          <p>🎉 The End 🎉</p>
+        `;
+      }
+    }
+  </script>
+</body>
+</html>
